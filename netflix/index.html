@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <button id="theme-toggle" class="theme-toggle" aria-label="Alternar modo claro/escuro" aria-pressed="false">🌙</button>
+    <main>
+        <h1>Quem está assistindo?</h1>
+        <section aria-labelledby="profiles-heading">
+            <h2 id="profiles-heading" class="sr-only">Perfis</h2>
+            <ul class="profiles-wrapper" aria-label="Categorias de perfis">
+                <li>
+                    <ol class="profiles" aria-label="Perfis de usuário">
+                        <li class="profile">
+                            <a class="profile-link" href="catalogo/catalogo.html" aria-label="Abrir catálogo do Perfil Júlio C.">
+                                <img src="assets/perfil-1.jpg" alt="Jovem sorrindo com jaqueta jeans">
+                                <span>Júlio C.</span>
+                            </a>
+                        </li>
+                        <li class="profile">
+                            <a class="profile-link" href="catalogo/catalogo.html" aria-label="Abrir catálogo do Perfil Laiza K.">
+                                <img src="assets/perfil-2.jpg" alt="Avatar do Perfil 2">
+                                <span>Laiza K.</span>
+                            </a>
+                        </li>
+                    </ol>
+                </li>
+            </ul>
+        </section>
+    </main>
+    <footer>
+        <p>© 2026 Netflix</p>
+    </footer>
+    <script src="theme.js"></script>
+</body>
+</html>
